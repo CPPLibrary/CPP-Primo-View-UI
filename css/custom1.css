@@ -1,0 +1,336 @@
+/*** Pomona (01CALS_PUP) ***/
+
+/*--------Top Banner ---------------*/
+/* collection topbar*/
+.prm-explore-main .header .transparent-top-bar div, prm-explore-main .header, prm-explore-main .header .transparent-top-bar:before, prm-search-bookmark-filter .md-button {
+                background-color: #FFFFFF;
+                color: #FFFFFF;
+                }
+                
+
+/* make collection pins a different color prm-icon md-icon.md-primoExplore-theme, change for color of scrolling top/pins buttons */
+/* .is-grid-view prm-gallery-item .collection-element .item-actions .md-button, .is-grid-view prm-gallery-item .collection-element .item-actions button, prm-icon md-icon, .result-item-actions .pin-button md-icon {
+                color: #3A913F!important;
+                } */
+
+/* Change background color for the Collections header to white */
+prm-collection-gallery-header .collection-header-inner {
+    background-color: #FFF; 
+} 
+/**collection topbar end**/
+
+/* navbar color change */
+
+.prm-primary-bg, prm-spinner.overlay-cover.light-on-dark:after, prm-search-bar, prm-journals-search-bar {
+    color: #333;
+    background-color: #f5f5f5;
+}
+.prm-primary-bg.prm-hue1, prm-spinner.prm-hue1.overlay-cover.light-on-dark:after, prm-topbar .top-nav-bar, prm-search-bar.prm-hue1, prm-journals-search-bar.prm-hue1 {
+    background-color: #f5f5f5;
+}
+.prm-primary-bg.prm-hue2, prm-spinner.prm-hue2.overlay-cover.light-on-dark:after, prm-search-bar.prm-hue2, prm-journals-search-bar.prm-hue2, md-backdrop.md-opaque {
+    background-color: #f5f5f5;
+}
+.prm-primary-bg.prm-hue3, prm-spinner.prm-hue3.overlay-cover.light-on-dark:after, prm-search-bar.prm-hue3, prm-journals-search-bar.prm-hue3 {
+    background-color: #f5f5f5;
+}
+.prm-primary-bg.prm-hue3-important, prm-spinner.prm-hue3-important.overlay-cover.light-on-dark:after, prm-user-area md-fab-toolbar.md-is-open md-fab-trigger .md-fab-toolbar-background, prm-user-area md-fab-toolbar.md-is-open md-fab-trigger ._md-fab-toolbar-background, prm-search-bar.prm-hue3-important, prm-journals-search-bar.prm-hue3-important {
+    background-color: #f5f5f5 !important;
+}
+.prm-primary-bg.prm-hue4, prm-spinner.prm-hue4.overlay-cover.light-on-dark:after, prm-search-bar.prm-hue4, prm-journals-search-bar.prm-hue4 {
+    background-color: #f5f5f5;
+}
+/* Change link color in top nav from white to black */
+div#mainMenu a {
+color: #333;
+}
+div#mainMenu a:hover {
+color: #709fab;
+}
+
+button#signInBtn {
+color: #333;
+}
+
+button#signInBtn:hover {
+color: #709fab;
+}
+
+button.button-with-menu-arrow.md-button {
+color: #333 !important;
+}
+
+button.button-with-menu-arrow.md-button:hover {
+color: #709fab;
+}
+
+prm-user-area-expandable .md-button.user-button .menu-arrow {
+    color: #333 !important;
+}
+
+/* Change QR and pin icon colors in top nav */
+div.top-nav-bar prm-icon {
+color: #333 !important;
+}
+
+div.top-nav-bar prm-icon:hover {
+color: #709fab !important;
+}
+/* search bar color change */
+
+.prm-primary-bg, prm-journals-search-bar, prm-search-bar, prm-spinner.overlay-cover.light-on-dark:after {
+    color: #333;
+    background-color: #01426a;
+}
+
+/* make logo clickable */
+
+prm-logo div.product-logo {
+    display:none;
+}
+
+prm-logo div.product-logo-local {
+    display: flex;
+}
+prm-logo .product-logo a:hover {
+    background-color:transparent;
+    text-transform:none;
+    box-shadow: none;
+}
+
+
+/* Hide "Edit" option in My Account > Personal Details */
+.prm-personal-info div md-card md-card-content.layout-align-space-around-center.layout-column button {
+	display: none;
+	visibility: hidden;
+}
+md-card#personalDetails md-card-header div.md-toolbar-tools button {
+	display: none;
+	visibility: hidden;
+}
+md-card#personalDetails md-card-header.transparent-toolbar.layout-fill {
+	height: 0;
+}
+
+/* remove the languages link from the User Area menu */
+
+.my-languages-ctm{
+
+display: none;
+
+}
+
+.my-languages-separator-ctm{
+
+display: none;
+
+}
+
+/* remove Saved Items link from the User Area menu */
+
+.my-favorties-ctm{
+
+display: none;
+
+}
+.my-favorties-separator-ctm{
+
+display: none;
+
+}
+
+/* remove the RefWorks link from the User Area menu */
+
+.my-refworks-ctm{
+
+display: none;
+
+}
+
+.my-refworks-separator-ctm{
+
+display: none;
+
+}
+
+/* Change "Advanced" search text to white */
+button.switch-to-advanced {
+    color: #fff !important;
+}
+
+button.switch-to-advanced:hover {
+    color: #333 !important;
+}
+
+
+/* Change background color on advanced search */
+prm-search-bar .advanced-search-backdrop {
+	background-color: #01426a;
+}
+/* Change button states in new theme */
+button.switch-to-simple {
+	color: #fff !important;
+}
+
+button.switch-to-simple:hover {
+	color: #333 !important;
+	background-color: #fff !important;
+}
+
+/* Change hover/focus state color on 'Request from other CSU libraries: CSU+' link */
+
+prm-service-button > button > span > a:hover, 
+prm-service-button > button > span > a:focus {
+    color: #FFF !important;
+}
+
+/* Change background color on citation options row */
+
+.full-view-section#action_list prm-action-list>md-nav-bar .md-nav-item .md-button:hover:not([disabled]),
+.full-view-section#action_list prm-action-list>md-nav-bar .md-nav-item .md-button:focus:not([disabled])
+ {
+    background-color: #d7e4fe !important;
+}
+
+/* Add some color to make call number in results link stand out */
+    
+.best-location-library-code {
+    color: #3a3a3a !important;
+    font-weight: 600;
+}
+
+.best-location-sub-location {
+    color: #3a3a3a !important;
+    font-weight: 600;
+}
+
+.best-location-delivery {
+	color: #1a4c76 !important;
+    font-weight: 600;
+}
+
+/*CSS to Hide Virtual Browse and Virtual Browse Button/link on Full Display */ 
+
+/* https://knowledge.exlibrisgroup.com/Primo/Knowledge_Articles/How_to_hide_Virtual_browse_functionality_in_Primo_Classic_and_New_UI */
+
+/* #virtualBrowse {
+    display:none;
+}
+
+button[aria-label="Virtual Browse"] {
+    display:none;
+} */
+
+
+/* **************** Changes to Full Display (WSU) **************** */
+
+/* Remove the anchor links on the left */
+prm-full-view .services-index-under #services-index {
+   display: none;
+}
+
+.full-view-section#action_list .full-view-section-content {
+    padding-left: 0;
+    background: #f3f3f3;
+    margin: -10px auto 0;
+    border: 1px solid #ddd;
+}
+
+/* Change the background and pop the content */
+prm-full-view-service-container {
+   display: block;
+   background-color: white;
+   border-radius: 8px;
+   padding: 10px;
+}
+
+/* move request options down */
+div.full-view-section-content {
+    margin-top: 20px;
+}
+
+prm-brief-result-container {
+    display: block;
+    width: 100%;
+    position: relative;
+}
+.__gt-xs .full-view-section-content {
+	padding-left: 0em;
+}
+#full-view-container > div.full-view-inner-container.flex {
+   background-color: #01426a;
+   border-color: #fff;
+}
+.full-view-section md-divider {
+    opacity: 1;
+    border-bottom: 2px solid #AAAAAA;
+}
+.section-title {
+    color: #01426a;
+    font-weight:400;
+}
+
+/* Corrects sizing of div of book info */
+.__gt-sm .full-view-inner-container #brief {
+    padding: 20px 0px 0 0px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+/* *********************************************************** */
+
+
+/* Make the class .flex-50 boxes fill the screen on smaller devices */
+
+@media (max-width: 568px) {
+div.flex-50 {
+    max-width: 100% !important;
+}
+}
+
+/* Top-bar alert message */
+csu-top-alert-bar .bar.alert-bar {
+	font-size: 1em;
+	font-weight: 700;
+	text-align: center;
+}
+csu-top-alert-bar .bar.alert-bar p {
+	margin-top: 0;
+	margin-bottom: 5px;
+
+}
+csu-top-alert-bar .bar.alert-bar a {
+	text-decoration: underline;
+	font-size: 1.1em;
+}
+csu-top-alert-bar .bar.alert-bar a:hover {
+	text-decoration:none !important;
+}
+csu-top-alert-bar .bar.alert-bar.yellow {
+	color: #343a40;
+	background-color: #ffc107 !important;
+	border-color: #ffc822;
+}
+csu-top-alert-bar .bar.alert-bar.yellow a {
+	color: #343a40;
+}
+csu-top-alert-bar .bar.alert-bar.red {
+	color: #ffffff;
+	background-color: #c70316 !important;
+	border-color: #c70316;
+ 
+}
+csu-top-alert-bar .bar.alert-bar.red a {
+	color: #ffffff;
+}
+
+/** Hide "search inside" for journals per Basecamp string 7.28.21 **/
+div#searchWithinJournal { display: none;} 
+prm-search-within-journal { display: none;} 
+.search-within-p-only { display:none; }
+
+/** Hide the rogue payment link **/
+
+a[ng-if="$ctrl.payFinesLink"] {
+	display: none !important;
+}
